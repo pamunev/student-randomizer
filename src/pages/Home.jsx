@@ -1,7 +1,7 @@
 import React from "react";
 import { Link } from "react-router-dom";
 
-const periods = ["1st", "2nd", "3rd", "5th", "6th", "7th"];
+const periods = ["1st", "2nd", "4th", "5th", "7th", "8th"];
 
 export default function Home() {
   return (
